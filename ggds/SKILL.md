@@ -34,7 +34,7 @@ This skill currently targets **GGDS 0.5.0 (draft, released 14 November 2026)**. 
 - `@ggds/create`: generates sites from institution information; settings are saved to `ggds-site.json`. Not the same as Nana's private configuration-driven platform.
 - `@ggds/check`: readiness checks for pages, accessibility, headers, speeds, email/domain; may run against built pages or live sites. It is not a NITA certification.
 
-Check `references/packages.md` for source links, and `references/performance.md` for practical budgets.
+Check the [package reference](references/packages.md) for source links and [performance guide](references/performance.md) for practical budgets.
 
 ## Prevent false confidence
 

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "title": "GGDS AI Agent Skill",
+  "lede": "Build with GGDS, not around it.",
+  "version": "GGDS CSS and tokens 0.5.0",
+  "status": "Installed format and CSS example tested; agent-host runtime compatibility unverified.",
+  "intro": "An independent, installable playbook for AI-assisted development. It tells an agent to verify official APIs, keep pages useful on poor connections and show its evidence. It is not a hosted agent or an official government service.",
+  "sections": [
+    {"id":"install","title":"01 · Install the skill","body":"Start in a reviewed checkout of this repository. Substitute the directory documented by your agent host. The installer refuses to overwrite an existing skill and does not contact external services.","code":"node scripts/install-skill.mjs \"$PWD/.agents/skills\""},
+    {"id":"prompt","title":"02 · Ask for a real journey","body":"Give the agent an actual user task, a network constraint and a definition of done. Ask it to verify the installed GGDS APIs before writing markup.","code":"Build a searchable fictional directory with official GGDS CSS. Keep search useful without JavaScript. Include accessible labels, recoverable empty results and evidence at 320px."},
+    {"id":"example","title":"03 · Run the example","body":"The Practice Directory exercises filtering, no matches and validation using server-rendered HTML and an official GGDS CSS subset. Open the printed localhost URL after startup.","code":"npm ci --ignore-scripts\nnpm test\nnpm run example"},
+    {"id":"review","title":"04 · Review the evidence","body":"Compare CSS and token versions with the official release. Test keyboard focus, contrast, 320px reflow and poor networks. A stylesheet size is not network transfer and an automated check is not accessibility certification."}
+  ],
+  "links": [
+    {"label":"Installation and troubleshooting","path":"docs/quickstart.md"},
+    {"label":"Read the installed skill","path":"ggds/SKILL.md"},
+    {"label":"Explore the runnable example","path":"examples/search/README.md"}
+  ]
+}

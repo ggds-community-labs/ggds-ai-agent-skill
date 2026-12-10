@@ -1,28 +1,19 @@
-# GGDS AI Agent Skill
+# Build with GGDS, not around it
 
-Installable, unofficial AI coding agent guidance for projects built with the **Ghana Government Design System**.
+**An installable, unofficial agent skill for the Ghana Government Design System.** It teaches an agent to verify official APIs, build real HTML-first workflows, and provide evidence instead of assuming that a checker pass means a site is ready.
 
-**Independent open-source project. Not the official GGDS skill and not endorsed by the Government of Ghana or NITA.** Built from public documentation, not Nana's private code.
+[Quick start](docs/quickstart.md) · [Skill instructions](ggds/SKILL.md) · [Runnable GGDS example](examples/search/README.md) · [Contribute](CONTRIBUTING.md)
 
-## Install
+| What you can do | Where to start |
+| --- | --- |
+| Install a skill with a known entrypoint | [Installation and host compatibility](docs/quickstart.md#install) |
+| See a functional, zero-JavaScript GGDS pattern | [Practice directory](examples/search/README.md) |
+| Choose a verified upstream package | [Package and release references](ggds/references/packages.md) |
+| Set budgets and test first-view performance | [Performance guide](ggds/references/performance.md) |
+| Report a sensitive security finding | [Security policy](SECURITY.md) |
 
-For Claude Code, copy the `ggds/` directory to `.claude/skills/ghana-government-design-system/`, or use a user-level skills folder. Other agents that accept Markdown skills can use `ggds/SKILL.md` as their entrypoint.
+## Evidence and boundaries
 
-## Use
+The runnable example pins the official CSS and tokens to **0.5.0**. Tests build an official four-component CSS subset and exercise actual HTTP search, no matches, invalid input and method handling. The suite validates the install layout against the skill specification. It does **not** prove that every agent host can load or reliably follow the skill, or that all ggds package APIs work.
 
-Ask the agent to build a GGDS-powered application and specify whether the project is an independent open-source service or an authorised government deployment. It will reference upstream package exports and verify that the chosen GGDS release is still current.
-
-## Verify
-
-```bash
-node scripts/check-skill.mjs
-```
-
-## Sources and restrictions
-
-- Upstream: https://github.com/ghana-gds/ggds
-- Initially verified against published GGDS `0.5.0` source, not against unreleased private platform code.
-- No official branding assets are bundled.
-- `@ggds/check` is the canonical validator; this skill's script checks only its own documentation.
-
-See [the instructions](ggds/SKILL.md) and [package references](ggds/references/packages.md).
+GGDS Community Labs is independent, not a Government of Ghana service or a NITA-endorsed product. No official identity assets are bundled. The original documentation and example in this repository are MIT-licensed; installed GGDS packages remain under their own upstream licences.
