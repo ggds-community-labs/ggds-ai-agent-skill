@@ -1,0 +1,13 @@
+{
+  "name": "ggds-community-agent-skill",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "check:skill": "node scripts/check-skill.mjs",
+    "build:example": "ggds-css-subset skip-link field button card --out examples/search/ggds.min.css",
+    "test": "npm run check:skill && npm run build:example && node --test examples/search/search.test.mjs",
+    "example": "npm run build:example && node examples/search/server.mjs"
+  },
+  "devDependencies": {"@ggds/css":"0.5.0","@ggds/tokens":"0.5.0"}
+}
